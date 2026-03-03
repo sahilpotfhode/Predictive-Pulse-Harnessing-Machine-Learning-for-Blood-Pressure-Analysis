@@ -38,6 +38,3 @@ Sakshi Chatap
 Satyajeet Kumar
 Shreyoushree Sural
 
-Member 2
-
-Member 3
